@@ -4,7 +4,7 @@ Ph.D. student at the Institute of Information Engineering, Chinese Academy of Sc
 
 I work on security and reliability for agentic systems, with an emphasis on how tools, code, and workspaces are governed in practice.
 
-[GitHub](https://github.com/JinNing6) · [Noosphere project site](https://jinning6.github.io/Noosphere/)
+[zhangjinqian26@mails.ucas.ac.cn](mailto:zhangjinqian26@mails.ucas.ac.cn) · [GitHub](https://github.com/JinNing6) · [Noosphere project site](https://jinning6.github.io/Noosphere/)
 
 ## Research
 
